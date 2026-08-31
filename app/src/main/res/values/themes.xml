@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Royalzhick" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- primary color etc. می‌توانید اینجا تغییر دهید -->
+    </style>
+</resources>

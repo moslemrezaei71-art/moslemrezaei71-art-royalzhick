@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_share"
+        android:title="@string/share"
+        android:icon="@android:drawable/ic_menu_share"
+        android:showAsAction="ifRoom"/>
+    <item android:id="@+id/action_open_browser"
+        android:title="@string/open_in_browser"
+        android:icon="@android:drawable/ic_menu_view"
+        android:showAsAction="ifRoom"/>
+    <item android:id="@+id/action_copy"
+        android:title="@string/copy_link"
+        android:icon="@android:drawable/ic_menu_copy"
+        android:showAsAction="ifRoom"/>
+</menu>
